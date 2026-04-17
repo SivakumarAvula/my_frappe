@@ -1,0 +1,158 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "stu-.###",
+ "creation": "2026-03-26 10:57:12.453866",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "details1_tab",
+  "applicant_name_section",
+  "applicant_name",
+  "date_of_birth",
+  "gender",
+  "applicant_contact_details_section",
+  "phone_number",
+  "email",
+  "address",
+  "tab_2_tab",
+  "applicant_educational_details_section",
+  "previous_qualification",
+  "marks_percentage",
+  "student_applicant",
+  "course_applied",
+  "documents",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "applicant_name_section",
+   "fieldtype": "Section Break",
+   "label": "Applicant Personal Details"
+  },
+  {
+   "fieldname": "applicant_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": " Applicant Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": " Date of Birth",
+   "reqd": 1
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "Male\nFemale\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "phone_number",
+   "fieldtype": "Data",
+   "label": "Phone Number"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "applicant_contact_details_section",
+   "fieldtype": "Section Break",
+   "label": "Applicant Contact Details"
+  },
+  {
+   "fieldname": "tab_2_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details2"
+  },
+  {
+   "fieldname": "previous_qualification",
+   "fieldtype": "Data",
+   "label": " Previous Qualification"
+  },
+  {
+   "fieldname": "applicant_educational_details_section",
+   "fieldtype": "Section Break",
+   "label": "Applicant Educational Details"
+  },
+  {
+   "fieldname": "details1_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details1"
+  },
+  {
+   "fieldname": "marks_percentage",
+   "fieldtype": "Float",
+   "label": " Marks Percentage",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "student_applicant",
+   "fieldtype": "Select",
+   "label": " Student Applicant",
+   "options": "Draft\nSubmitted\nUnder Review\nApproved\nRejected"
+  },
+  {
+   "fieldname": "course_applied",
+   "fieldtype": "Link",
+   "label": " Course Applied",
+   "options": "Course"
+  },
+  {
+   "fieldname": "documents",
+   "fieldtype": "Table",
+   "label": " Documents",
+   "options": "Student Documents"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Student Applicant",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-04-13 13:04:03.760966",
+ "modified_by": "Administrator",
+ "module": "Admission",
+ "name": "Student Applicant",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

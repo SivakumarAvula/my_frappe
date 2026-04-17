@@ -1,0 +1,1 @@
+A student has submitted a new application

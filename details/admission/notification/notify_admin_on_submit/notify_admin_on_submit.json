@@ -1,0 +1,31 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "condition": "doc.workflow_state == \"Submitted\"",
+ "creation": "2026-04-10 15:17:05.196163",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Student Applicant",
+ "enabled": 1,
+ "event": "Submit",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "A Student  has Submitted a new application",
+ "message_type": "Markdown",
+ "modified": "2026-04-10 15:17:05.196163",
+ "modified_by": "Administrator",
+ "module": "Admission",
+ "name": "Notify admin on submit",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_document_field": "owner",
+   "receiver_by_role": "Admission Officer"
+  }
+ ],
+ "send_system_notification": 0,
+ "send_to_all_assignees": 0,
+ "subject": "New Application Submitted"
+}

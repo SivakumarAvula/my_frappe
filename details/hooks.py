@@ -246,4 +246,14 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
+#app_include_css = ["/assets/details/css/frappe_custom_theme.css"]
+#app_include_js  = ["/assets/details/js/frappe_custom_theme.js"]
+app_include_js = [
+    "/assets/details/js/frappe_custom_theme.js",
+    "/assets/details/js/frappe_v15_ai_assistant.js"
+]
 
+app_include_css = [
+    "/assets/details/css/frappe_custom_theme.css",
+    "/assets/details/css/frappe_v15_ai_assistant.css"
+]
